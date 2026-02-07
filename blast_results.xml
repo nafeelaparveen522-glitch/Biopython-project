@@ -1,0 +1,1441 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nr</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1666971</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>165</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1666971</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>165</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>ref|WP_003403446.1|</Hit_id>
+  <Hit_def>MULTISPECIES: DUF3060 domain-containing protein [Mycobacterium] &gt;ref|NP_215193.1| hypothetical protein Rv0679c [Mycobacterium tuberculosis H37Rv] &gt;gb|AFE11995.1| hypothetical protein MRGA423_04230 [Mycobacterium tuberculosis RGTB423] &gt;gb|AFE15642.1| hypothetical protein MRGA327_04250 [Mycobacterium tuberculosis RGTB327] &gt;gb|AGL30118.1| threonine rich protein [Mycobacterium tuberculosis EAI5/NITR206] &gt;gb|EFD42294.1| conserved hypothetical threonine rich protein [Mycobacterium tuberculosis variant africanum K85] &gt;gb|EFO76081.1| conserved threonine rich protein [Mycobacterium tuberculosis SUMu001] &gt;gb|EFP14627.1| conserved threonine rich protein [Mycobacterium tuberculosis SUMu002] &gt;gb|EFP31945.1| conserved threonine rich protein [Mycobacterium tuberculosis SUMu006] &gt;gb|EFP52268.1| conserved threonine rich protein [Mycobacterium tuberculosis SUMu011] &gt;gb|EFP55906.1| conserved threonine rich protein [Mycobacterium tuberculosis SUMu012] &gt;gb|EPZ63604.1| conserved threonine rich protein [Mycobacterium tuberculosis &apos;98-R604 INH-RIF-EM&apos;] &gt;gb|KAM28422.1| threonine rich protein [Mycobacterium tuberculosis 2101HD] &gt;gb|KAN91509.1| threonine rich protein [Mycobacterium tuberculosis variant bovis Bz 31150] &gt;gb|KAO03829.1| threonine rich protein [Mycobacterium tuberculosis variant bovis B2 7505] &gt;gb|KBG18241.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL010071] &gt;gb|KBG53913.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL010099] &gt;gb|KBH18172.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL010128] &gt;gb|KBH72217.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL020136] &gt;gb|KBI35282.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL020173] &gt;gb|KBI37582.1| threonine rich protein [Mycobacterium tuberculosis variant africanum MAL020176]</Hit_def>
+  <Hit_accession>WP_003403446</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>323.168</Hsp_bit-score>
+      <Hsp_score>827</Hsp_score>
+      <Hsp_evalue>8.38423e-111</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>165</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>ref|WP_049960178.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|KCO15689.1| threonine rich protein [Mycobacterium tuberculosis BTB07-283] &gt;gb|QOM62820.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_049960178</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.627</Hsp_bit-score>
+      <Hsp_score>823</Hsp_score>
+      <Hsp_evalue>3.56893e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>165</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVKKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MV+KPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>ref|WP_078800953.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CKL82688.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CKL97951.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CKR50180.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CKS10296.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CNL94374.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_078800953</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.627</Hsp_bit-score>
+      <Hsp_score>823</Hsp_score>
+      <Hsp_evalue>3.93939e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRVTHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADR THSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>ref|WP_003901898.1|</Hit_id>
+  <Hit_def>MULTISPECIES: DUF3060 domain-containing protein [Mycobacterium] &gt;gb|AGJ66698.1| threonine rich protein [Mycobacterium tuberculosis str. Beijing/NITR203] &gt;gb|KAK28147.1| hypothetical protein AZ55_03905 [Mycobacterium tuberculosis CWCFVRF MDRTB 670] &gt;gb|AGL99146.1| hypothetical protein CFBS_0714 [Mycobacterium tuberculosis CCDC5079] &gt;gb|AHJ41360.1| hypothetical protein HKBS1_0714 [Mycobacterium tuberculosis HKBS1] &gt;gb|AHJ45512.1| hypothetical protein HKBT2_0715 [Mycobacterium tuberculosis BT2]</Hit_def>
+  <Hit_accession>WP_003901898</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.627</Hsp_bit-score>
+      <Hsp_score>823</Hsp_score>
+      <Hsp_evalue>4.54342e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>ref|WP_105826370.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|PRH91861.1| hypothetical protein B8A26_10150 [Mycobacterium tuberculosis variant pinnipedii] &gt;gb|RAM27743.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis variant pinnipedii] &gt;gb|RAM30280.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis variant pinnipedii] &gt;gb|XAM34387.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_105826370</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>5.47518e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTAGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVT GGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>ref|WP_102800685.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|AUP82370.1| hypothetical protein C0094_03665 [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_102800685</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>5.72086e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNKLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDN LTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>ref|WP_057132391.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CRG16443.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_057132391</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>6.17761e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRTDRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLR DRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>ref|WP_049957771.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|KBC46003.1| threonine rich protein [Mycobacterium tuberculosis M2116]</Hit_def>
+  <Hit_accession>WP_049957771</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>6.17761e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTTTLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTT TLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>emb|CFA22250.1|</Hit_id>
+  <Hit_def>Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>CFA22250</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>321.242</Hsp_bit-score>
+      <Hsp_score>822</Hsp_score>
+      <Hsp_evalue>6.38437e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCRSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGC STANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>ref|WP_055374990.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CKM15555.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CKN68239.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_055374990</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>7.36328e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTATPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTA PPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>ref|WP_049957811.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|KAZ59233.1| threonine rich protein [Mycobacterium tuberculosis M1415]</Hit_def>
+  <Hit_accession>WP_049957811</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>8.68072e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGITATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIG TATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>ref|WP_129368582.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|RXR71486.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_129368582</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>9.07023e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTADNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPT DNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>ref|WP_050069962.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_050069962</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>9.58178e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTEESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTT ESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>ref|WP_044091782.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|AYP11147.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis variant bovis BCG] &gt;gb|KAM00722.1| threonine rich protein [Mycobacterium tuberculosis M1029] &gt;gb|KAS98226.1| threonine rich protein [Mycobacterium tuberculosis TKK_03_0116] &gt;gb|KAU06467.1| threonine rich protein [Mycobacterium tuberculosis TKK_04_0080] &gt;gb|KAW31451.1| threonine rich protein [Mycobacterium tuberculosis TKK_04_0085]</Hit_def>
+  <Hit_accession>WP_044091782</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.857</Hsp_bit-score>
+      <Hsp_score>821</Hsp_score>
+      <Hsp_evalue>9.58178e-110</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVELDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVV LDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>ref|WP_055389742.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CKT50817.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_055389742</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.03468e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRFTHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADR THSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>ref|WP_206280910.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|QSJ23650.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|QSJ27550.1| DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_206280910</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.08111e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDXTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>ref|WP_049958605.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|KBA26567.1| threonine rich protein [Mycobacterium tuberculosis M1459]</Hit_def>
+  <Hit_accession>WP_049958605</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.15468e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRDDRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLR DRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>ref|WP_070903048.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_070903048</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.15468e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALADAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALA AALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>ref|WP_095794242.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|ASZ25218.1| hypothetical protein CK481_03645 [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_095794242</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.16742e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVNGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNV GSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>ref|WP_015287891.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium canetti] &gt;gb|MBC9074619.1| DUF3060 domain-containing protein [Mycobacterium canetti] &gt;gb|MEQ6318723.1| DUF3060 domain-containing protein [Mycobacterium canetti] &gt;gb|WRO40705.1| Conserved threonine rich protein [Mycobacterium canetti] &gt;emb|CCK50597.1| Conserved protein of unknown function, threonine rich, possibly exported [Mycobacterium canettii CIPT 140060008] &gt;emb|CCK58700.1| Conserved protein of unknown function, threonine rich, possibly exported [Mycobacterium canettii CIPT 140070010]</Hit_def>
+  <Hit_accession>WP_015287891</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.33173e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATPTTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT TTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>ref|WP_057375406.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CKR96756.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_057375406</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.472</Hsp_bit-score>
+      <Hsp_score>820</Hsp_score>
+      <Hsp_evalue>1.36127e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSPTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCS TANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>ref|WP_055381461.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CKO84479.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_055381461</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>320.087</Hsp_bit-score>
+      <Hsp_score>819</Hsp_score>
+      <Hsp_evalue>1.40683e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALARAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALA AAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>gb|MEQ0600890.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>MEQ0600890</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.701</Hsp_bit-score>
+      <Hsp_score>818</Hsp_score>
+      <Hsp_evalue>2.15824e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASNQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTAS QIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>ref|WP_338638270.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;dbj|BCR51914.1| hypothetical protein VNDN067_07040 [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_338638270</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.701</Hsp_bit-score>
+      <Hsp_score>818</Hsp_score>
+      <Hsp_evalue>2.23047e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>163</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLAAFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLA FALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>emb|CKL94804.1|</Hit_id>
+  <Hit_def>Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>CKL94804</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.701</Hsp_bit-score>
+      <Hsp_score>818</Hsp_score>
+      <Hsp_evalue>2.60085e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAALTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAA TVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>ref|WP_077575337.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|AQO12633.1| hypothetical protein L773_03600 [Mycobacterium tuberculosis TRS16]</Hit_def>
+  <Hit_accession>WP_077575337</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.701</Hsp_bit-score>
+      <Hsp_score>818</Hsp_score>
+      <Hsp_evalue>2.74753e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGPDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVG DNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>ref|WP_055375870.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;emb|CFA39537.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_055375870</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.316</Hsp_bit-score>
+      <Hsp_score>817</Hsp_score>
+      <Hsp_evalue>2.90249e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTGTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPT TTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>ref|WP_413297653.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_413297653</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>319.316</Hsp_bit-score>
+      <Hsp_score>817</Hsp_score>
+      <Hsp_evalue>3.23912e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKD</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINK+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>gb|MFV4453666.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>MFV4453666</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.546</Hsp_bit-score>
+      <Hsp_score>815</Hsp_score>
+      <Hsp_evalue>5.85821e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>163</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNTIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANN IAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>ref|WP_049959389.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis] &gt;gb|KCF58732.1| threonine rich protein [Mycobacterium tuberculosis KT-0011]</Hit_def>
+  <Hit_accession>WP_049959389</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>318.546</Hsp_bit-score>
+      <Hsp_score>815</Hsp_score>
+      <Hsp_evalue>6.60976e-109</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>163</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNSINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGN INKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>gb|AGL22429.1|</Hit_id>
+  <Hit_def>threonine rich protein [Mycobacterium tuberculosis str. Haarlem/NITR202]</Hit_def>
+  <Hit_accession>AGL22429</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>316.62</Hsp_bit-score>
+      <Hsp_score>810</Hsp_score>
+      <Hsp_evalue>3.28053e-108</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>162</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MXEKPLRADRXTHSRLATFALALAAAAXPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>M EKPLRADR THSRLATFALALAAAA PLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>ref|WP_051068205.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium canetti]</Hit_def>
+  <Hit_accession>WP_051068205</Hit_accession>
+  <Hit_len>167</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>7.02035e-108</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>167</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>167</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT--ATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATPTTTTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT   TTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>gb|AUS49748.1|</Hit_id>
+  <Hit_def>transmembrane protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>AUS49748</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.849</Hsp_bit-score>
+      <Hsp_score>808</Hsp_score>
+      <Hsp_evalue>8.90419e-108</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>161</Hsp_identity>
+      <Hsp_positive>161</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAXXLPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDXXVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAA  LPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD  VTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>ref|WP_015302627.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium canetti] &gt;emb|CCK54626.1| Conserved protein of unknown function, threonine rich, possibly exported [Mycobacterium canettii CIPT 140070008]</Hit_def>
+  <Hit_accession>WP_015302627</Hit_accession>
+  <Hit_len>168</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>315.464</Hsp_bit-score>
+      <Hsp_score>807</Hsp_score>
+      <Hsp_evalue>1.30021e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>168</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>164</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>168</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT---ATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATPTTTTTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT    TTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>ref|WP_014000358.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium canetti] &gt;gb|MBA2785335.1| DUF3060 domain-containing protein [Mycobacterium canetti] &gt;emb|CCC43020.1| conserved hypothetical threonine rich protein [Mycobacterium canettii CIPT 140010059]</Hit_def>
+  <Hit_accession>WP_014000358</Hit_accession>
+  <Hit_len>166</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>314.309</Hsp_bit-score>
+      <Hsp_score>804</Hsp_score>
+      <Hsp_evalue>2.82322e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>166</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>163</Hsp_identity>
+      <Hsp_positive>164</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>166</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT-ATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATPTTTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSNNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPAT  TTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGS+NTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gb|AGL26158.1|</Hit_id>
+  <Hit_def>threonine rich protein [Mycobacterium tuberculosis CAS/NITR204]</Hit_def>
+  <Hit_accession>AGL26158</Hit_accession>
+  <Hit_len>165</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>313.538</Hsp_bit-score>
+      <Hsp_score>802</Hsp_score>
+      <Hsp_evalue>5.94281e-107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>165</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>161</Hsp_identity>
+      <Hsp_positive>161</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>165</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGAVQPANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAG    ANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>ref|WP_015292370.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium canetti] &gt;emb|CCK62780.1| Conserved protein of unknown function, threonine rich, possibly exported [Mycobacterium canettii CIPT 140070017]</Hit_def>
+  <Hit_accession>WP_015292370</Hit_accession>
+  <Hit_len>166</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>311.997</Hsp_bit-score>
+      <Hsp_score>798</Hsp_score>
+      <Hsp_evalue>2.29558e-106</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>166</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>162</Hsp_identity>
+      <Hsp_positive>162</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>166</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATT-TTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLAALALALAAAALPLAGCSSTANPPAATTTPATPTTATTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLA  ALALAAAALPLAGCSSTANPPAATTTPAT TT TTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>gb|KHG69663.1|</Hit_id>
+  <Hit_def>hypothetical protein Mt3935_03760 [Mycobacterium tuberculosis] &gt;gb|KHS04615.1| hypothetical protein RO48_03295 [Mycobacterium tuberculosis] &gt;gb|KIU63072.1| hypothetical protein SR37_03985 [Mycobacterium tuberculosis variant bovis] &gt;emb|SGE24095.1| Conserved protein of uncharacterised function, threonine rich, possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>KHG69663</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>310.457</Hsp_bit-score>
+      <Hsp_score>794</Hsp_score>
+      <Hsp_evalue>7.59398e-106</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>160</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>159</Hsp_identity>
+      <Hsp_positive>160</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>160</Hsp_align-len>
+      <Hsp_qseq>LRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>+RADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>gb|AJP81251.1|</Hit_id>
+  <Hit_def>hypothetical protein K651_05710 [Mycobacterium tuberculosis] &gt;gb|AJW51118.1| hypothetical protein UB21_03575 [Mycobacterium tuberculosis] &gt;gb|AMP30106.1| hypothetical protein UZ39_05685 [Mycobacterium tuberculosis] &gt;gb|KIN22523.1| hypothetical protein SC13_06020 [Mycobacterium tuberculosis] &gt;gb|KOF61632.1| hypothetical protein TL06_04735 [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>AJP81251</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>308.531</Hsp_bit-score>
+      <Hsp_score>789</Hsp_score>
+      <Hsp_evalue>4.90432e-105</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>160</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>158</Hsp_identity>
+      <Hsp_positive>159</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>160</Hsp_align-len>
+      <Hsp_qseq>LRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>+RADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gb|MEQ0805351.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>MEQ0805351</Hit_accession>
+  <Hit_len>167</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>301.212</Hsp_bit-score>
+      <Hsp_score>770</Hsp_score>
+      <Hsp_evalue>5.50104e-102</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>154</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>154</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>154</Hsp_identity>
+      <Hsp_positive>154</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>154</Hsp_align-len>
+      <Hsp_qseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTID</Hsp_qseq>
+      <Hsp_hseq>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTID</Hsp_hseq>
+      <Hsp_midline>MVEKPLRADRATHSRLATFALALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTID</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>emb|CKR44207.1|</Hit_id>
+  <Hit_def>Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis] &gt;emb|CKU37915.1| Conserved protein of uncharacterised function%2C threonine rich%2C possibly exported [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>CKR44207</Hit_accession>
+  <Hit_len>138</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>268.085</Hsp_bit-score>
+      <Hsp_score>684</Hsp_score>
+      <Hsp_evalue>2.23551e-89</Hsp_evalue>
+      <Hsp_query-from>28</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>138</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>137</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>138</Hsp_align-len>
+      <Hsp_qseq>LPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>+PLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gb|EFD46022.1|</Hit_id>
+  <Hit_def>conserved threonine rich protein [Mycobacterium tuberculosis T17]</Hit_def>
+  <Hit_accession>EFD46022</Hit_accession>
+  <Hit_len>167</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>263.077</Hsp_bit-score>
+      <Hsp_score>671</Hsp_score>
+      <Hsp_evalue>7.05733e-87</Hsp_evalue>
+      <Hsp_query-from>10</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>167</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>142</Hsp_identity>
+      <Hsp_positive>144</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>166</Hsp_align-len>
+      <Hsp_qseq>RATHSRLATFALA------LAAAALP----LAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>RWSRNRCAPIALPTPGWRPLLWRWLPQRCRWPGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>R + +R A  AL       L    LP      GCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gb|NKE26712.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>NKE26712</Hit_accession>
+  <Hit_len>126</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>242.276</Hsp_bit-score>
+      <Hsp_score>617</Hsp_score>
+      <Hsp_evalue>2.4435e-79</Hsp_evalue>
+      <Hsp_query-from>40</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>126</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>125</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>126</Hsp_align-len>
+      <Hsp_qseq>PAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>PAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>PAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>ref|WP_116266178.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein, partial [Mycobacterium tuberculosis] &gt;gb|REN88894.1| DUF3060 domain-containing protein, partial [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>WP_116266178</Hit_accession>
+  <Hit_len>114</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>224.942</Hsp_bit-score>
+      <Hsp_score>572</Hsp_score>
+      <Hsp_evalue>1.36996e-72</Hsp_evalue>
+      <Hsp_query-from>52</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>114</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>114</Hsp_identity>
+      <Hsp_positive>114</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>114</Hsp_align-len>
+      <Hsp_qseq>TTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>TTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>TTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>gb|AKO23664.1|</Hit_id>
+  <Hit_def>hypothetical protein GS11_0738 [Mycobacterium tuberculosis variant bovis BCG] &gt;gb|EAY59069.1| conserved hypothetical threonine rich protein [Mycobacterium tuberculosis C] &gt;gb|KDA13836.1| Cell division protein DivIC (FtsB), stabilizes FtsL against RasP cleavage [Mycobacterium tuberculosis] &gt;emb|CCG10546.1| putative THREONINE RICH protein [Mycobacterium tuberculosis 7199-99] &gt;dbj|BAL64562.1| putative threonine rich protein [Mycobacterium tuberculosis str. Erdman = ATCC 35801]</Hit_def>
+  <Hit_accession>AKO23664</Hit_accession>
+  <Hit_len>102</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>203.371</Hsp_bit-score>
+      <Hsp_score>516</Hsp_score>
+      <Hsp_evalue>3.13965e-64</Hsp_evalue>
+      <Hsp_query-from>64</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>102</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>101</Hsp_identity>
+      <Hsp_positive>102</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>102</Hsp_align-len>
+      <Hsp_qseq>VTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>+TTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>ref|WP_075542338.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium innocens] &gt;emb|VBA35527.1| hypothetical protein LAUMK13_00777 [Mycobacterium innocens]</Hit_def>
+  <Hit_accession>WP_075542338</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>203.756</Hsp_bit-score>
+      <Hsp_score>517</Hsp_score>
+      <Hsp_evalue>1.63841e-63</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>164</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>158</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>130</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>161</Hsp_align-len>
+      <Hsp_qseq>LRADRATHSRLATFAL--ALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINK</Hsp_qseq>
+      <Hsp_hseq>MRAHVPT-SRLSAIALTLALGATATGLAGCSSTANPPPATS--SSGKPTTATSSGTAAPSTSNGPPTTASIEIGNMLNYGSIGTTATLDCADGKSLNVAGSENTLTVNGTCSTVTIGGTNNKITFDKVDQQLSVLGLNNTITYKNGDPQVDNIGSGNTINK</Hsp_hseq>
+      <Hsp_midline>+RA   T SRL+  AL  AL A A  LAGCSSTANPP AT+  ++   TTATS  TAAP+ + G  TTASI+IG+ML YGSIGTTATLDCADGKSLNVAGS+NTLTVNGTC TVT+GG NNKI FD++D++L V+GL+NT+TYKNGDP +DN+G+GN INK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gb|AEJ45821.1|</Hit_id>
+  <Hit_def>conserved threonine rich protein [Mycobacterium tuberculosis CCDC5079] &gt;gb|AEJ49459.1| conserved threonine rich protein [Mycobacterium tuberculosis CCDC5180] &gt;gb|AOZ41756.1| hypothetical protein BTB1458_0746 [Mycobacterium tuberculosis]</Hit_def>
+  <Hit_accession>AEJ45821</Hit_accession>
+  <Hit_len>102</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>201.06</Hsp_bit-score>
+      <Hsp_score>510</Hsp_score>
+      <Hsp_evalue>2.49242e-63</Hsp_evalue>
+      <Hsp_query-from>64</Hsp_query-from>
+      <Hsp_query-to>165</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>102</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>100</Hsp_identity>
+      <Hsp_positive>101</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>102</Hsp_align-len>
+      <Hsp_qseq>VTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINKE</Hsp_qseq>
+      <Hsp_hseq>MTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDKTVTYKNGDPTIDNLGAGNRINKE</Hsp_hseq>
+      <Hsp_midline>+TTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLD TVTYKNGDPTIDNLGAGNRINKE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>ref|WP_075511124.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium ostraviense] &gt;gb|KZS61716.1| hypothetical protein A4G28_18080 [Mycobacterium ostraviense] &gt;gb|UGT90666.1| DUF3060 domain-containing protein [Mycobacterium ostraviense]</Hit_def>
+  <Hit_accession>WP_075511124</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>201.83</Hsp_bit-score>
+      <Hsp_score>512</Hsp_score>
+      <Hsp_evalue>7.42071e-63</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>164</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>158</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>130</Hsp_positive>
+      <Hsp_gaps>5</Hsp_gaps>
+      <Hsp_align-len>161</Hsp_align-len>
+      <Hsp_qseq>LRADRATHSRLATFAL--ALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINK</Hsp_qseq>
+      <Hsp_hseq>MRAHVPT-SRLSAIALTLALGATAVGLVGCSSTANPPPATS--SSAKPTTATSSGTAAPSTSAGPPTTASIEIGNTLNYGSIGTTATLDCADGKSLNVAGSENTLTVNGTCSTVTIGGTNNKITFDKIDQQLSVLGLNNTITYKNGDPKVDNIGSGNTINK</Hsp_hseq>
+      <Hsp_midline>+RA   T SRL+  AL  AL A A+ L GCSSTANPP AT+  ++A  TTATS  TAAP+ + G  TTASI+IG+ L YGSIGTTATLDCADGKSLNVAGS+NTLTVNGTC TVT+GG NNKI FD+ID++L V+GL+NT+TYKNGDP +DN+G+GN INK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>ref|WP_075547018.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium persicum] &gt;gb|KZS84036.1| hypothetical protein A4G31_17770 [Mycobacterium persicum] &gt;gb|ORB59155.1| hypothetical protein BST40_00950 [Mycobacterium persicum] &gt;gb|ORB90953.1| hypothetical protein B1T49_18845 [Mycobacterium persicum] &gt;gb|ORB96339.1| hypothetical protein B1T44_19610 [Mycobacterium persicum] &gt;gb|ORC03057.1| hypothetical protein B1T48_19180 [Mycobacterium persicum]</Hit_def>
+  <Hit_accession>WP_075547018</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>199.519</Hsp_bit-score>
+      <Hsp_score>506</Hsp_score>
+      <Hsp_evalue>7.72078e-62</Hsp_evalue>
+      <Hsp_query-from>14</Hsp_query-from>
+      <Hsp_query-to>164</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>158</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>105</Hsp_identity>
+      <Hsp_positive>124</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>153</Hsp_align-len>
+      <Hsp_qseq>SRLATFALALA--AAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINK</Hsp_qseq>
+      <Hsp_hseq>SRLSAIALTLAFGATAAGLVGCSSTANPPPATS--SSAKPTTAPSSGTAAPSTSAGPPTTASIEIGNMLNYGSIGTTATLDCADGKSLNVAGSENTLTVNGTCSTVTIGGTNNKITFDKIDQHLSVLGLNNSITYKNGDPQVDNIGSGNTINK</Hsp_hseq>
+      <Hsp_midline>SRL+  AL LA  A A  L GCSSTANPP AT+  ++A  TTA S  TAAP+ + G  TTASI+IG+ML YGSIGTTATLDCADGKSLNVAGS+NTLTVNGTC TVT+GG NNKI FD+ID+ L V+GL+N++TYKNGDP +DN+G+GN INK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>ref|WP_023370870.1|</Hit_id>
+  <Hit_def>DUF3060 domain-containing protein [Mycobacterium kansasii] &gt;gb|AGZ52234.1| hypothetical protein MKAN_19505 [Mycobacterium kansasii ATCC 12478] &gt;gb|ARG56084.1| hypothetical protein B1T43_09690 [Mycobacterium kansasii] &gt;gb|ARG61402.1| hypothetical protein B1T45_08980 [Mycobacterium kansasii] &gt;gb|ARG69211.1| hypothetical protein B1T47_09390 [Mycobacterium kansasii] &gt;gb|ARG76171.1| hypothetical protein B1T51_18755 [Mycobacterium kansasii]</Hit_def>
+  <Hit_accession>WP_023370870</Hit_accession>
+  <Hit_len>160</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>199.134</Hsp_bit-score>
+      <Hsp_score>505</Hsp_score>
+      <Hsp_evalue>1.004e-61</Hsp_evalue>
+      <Hsp_query-from>15</Hsp_query-from>
+      <Hsp_query-to>164</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>158</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>104</Hsp_identity>
+      <Hsp_positive>124</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>152</Hsp_align-len>
+      <Hsp_qseq>RLATFAL--ALAAAALPLAGCSSTANPPAATTTPATATTTTATSGPTAAPTVTTGESTTASIQIGDMLTYGSIGTTATLDCADGKSLNVAGSDNTLTVNGTCETVTVGGANNKIAFDRIDERLVVVGLDNTVTYKNGDPTIDNLGAGNRINK</Hsp_qseq>
+      <Hsp_hseq>RLSAIALTLALGATAVGLVGCSSTANPPPATS--SSGKPTTATSSGTAAPSTSNGPPTTASIEIGNMLNYGSIGTTATLDCADGKSLNVAGSENTLTVNGTCSTVTIGGTNNKITFDKIDQHLSVLGLNNTITYKDGDPKVDNIGSGNTINK</Hsp_hseq>
+      <Hsp_midline>RL+  AL  AL A A+ L GCSSTANPP AT+  ++   TTATS  TAAP+ + G  TTASI+IG+ML YGSIGTTATLDCADGKSLNVAGS+NTLTVNGTC TVT+GG NNKI FD+ID+ L V+GL+NT+TYK+GDP +DN+G+GN INK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>992672285</Statistics_db-num>
+      <Statistics_db-len>377385951225</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
